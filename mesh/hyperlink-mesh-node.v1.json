@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "hyperlink-mesh-node/1",
+  "nodeId": "gaia.nexus-generation",
+  "nodeType": "repository",
+  "repository": "IAMCrypticNexus/Gaia_The_Nexus_Generation",
+  "owner": "IAMCrypticNexus",
+  "canonicalUri": "https://github.com/IAMCrypticNexus/Gaia_The_Nexus_Generation",
+  "moduleVersion": "1.0.0",
+  "apiVersion": "not-configured",
+  "description": "Gaia-The-Nexus-Generation repository; current README identifies the project but provides no technical capability inventory.",
+  "dependencies": [],
+  "capabilities": [],
+  "endpoints": [],
+  "lifecycle": "discovered",
+  "verification": {
+    "status": "unknown",
+    "evidence": [
+      "https://github.com/IAMCrypticNexus/Gaia_The_Nexus_Generation/blob/main/README.md"
+    ]
+  },
+  "metadata": {
+    "manifestRevision": "1.0.0",
+    "defaultBranch": "main",
+    "meshIntegration": "manifest-only",
+    "transportProtocol": "not-configured",
+    "capabilityAdvertisement": "none",
+    "remoteExecution": false,
+    "activation": "disabled-pending-contract-and-owner-review"
+  }
+}
